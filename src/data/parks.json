@@ -909,14 +909,14 @@
     "states": ["TX"],
     "images": [
       {
-        "url": "https://www.nps.gov/common/uploads/structured_data/39EC3CA1-9934-FE72-CF899277FA59400B.jpg",
-        "title": "Beaver Slide Trail",
-        "altText": "Tupelo trees growing on the edge of a reflective pond in the woods in spring."
+        "url": "https://www.nps.gov/common/uploads/structured_data/CF729488-9AC6-5ACA-DB9110EF76F4AF63.jpg",
+        "title": "Bald Cypress",
+        "altText": "Wide bald cypress tree trunk showing deep vertical grooves, standing in calm murky water."
       },
       {
-        "url": "https://www.nps.gov/common/uploads/structured_data/A234EDCB-029E-0510-504D8E364BD5F601.jpg",
-        "title": "Collins Pond, Woodlands Trail",
-        "altText": "A calm pond reflecting red, green, and yellow foliage of trees along its shore."
+        "url": "https://www.nps.gov/common/uploads/structured_data/CF9CA5CB-F6C7-8BCE-35AB2D76A25BB748.jpg",
+        "title": "Beech Woods Trail",
+        "altText": "Green, yellow, and orange foliage on trees in a dense forest along a leaf-covered trail in fall."
       }
     ],
     "designation": "National Preserve"
@@ -3102,14 +3102,14 @@
     "states": ["FL"],
     "images": [
       {
-        "url": "https://www.nps.gov/common/uploads/structured_data/3C8547ED-1DD8-B71B-0B596F29F0A9A60B.jpg",
-        "title": "American Alligator",
-        "altText": "An American Alligator high walks the Anhinga Trail."
+        "url": "https://www.nps.gov/common/uploads/structured_data/90E8FE2E-F205-64D0-CA79B721262E5E18.jpg",
+        "title": "2025 Photo Contest Grand Prize Winner: Flamingo Florida",
+        "altText": "Several pink flamingos stand in water"
       },
       {
-        "url": "https://www.nps.gov/common/uploads/structured_data/17EC840E-9926-2E09-F2DD47A282915BBB.jpg",
-        "title": "Cypress Tree Sunrise",
-        "altText": "A sunset creates a silhouette of a cypress tree with needle-like leaves that is shaped like an 'N'."
+        "url": "https://www.nps.gov/common/uploads/structured_data/9179F4DC-003F-29F3-D88BCEE21E82618B.jpg",
+        "title": "2025 Photo Contest Honorable Mention: It's Not Easy Being Green",
+        "altText": "A green insect walks on a leaf"
       }
     ],
     "designation": "National Park"
@@ -4451,9 +4451,9 @@
         "altText": "The Golden Spike National Historical Park's Visitor Center colorful stone entrance"
       },
       {
-        "url": "https://www.nps.gov/common/uploads/structured_data/2D399A66-D26D-B190-75511CDDB6EB1874.jpg",
-        "title": "Golden Spike Park Entrance Sign",
-        "altText": "Winter View of Golden Spike Entrance Sign"
+        "url": "https://www.nps.gov/common/uploads/structured_data/9EF1F2CC-BD56-E3E7-667511826EAF231E.jpeg",
+        "title": "Jupiter in winter",
+        "altText": "Jupiter in winter"
       }
     ],
     "designation": "National Historical Park"
@@ -5377,9 +5377,9 @@
         "altText": "Color photo of Independence Hall as seen from the north side of Chestnut Street."
       },
       {
-        "url": "https://www.nps.gov/common/uploads/structured_data/3C7F9D13-1DD8-B71B-0BE8FB36B0FC184C.jpg",
-        "title": "Independence Visitor Center",
-        "altText": "A color photo of the Independence Visitor Center showing a brick building with tall windows."
+        "url": "https://www.nps.gov/common/uploads/structured_data/F8C20297-011F-9B36-6C2ABF42BF23868A.jpg",
+        "title": "Independence Hall in Winter",
+        "altText": "Brick building with a clock tower in a winter scene with snow on the ground"
       }
     ],
     "designation": "National Historical Park"
@@ -5660,14 +5660,14 @@
     "states": ["CA"],
     "images": [
       {
-        "url": "https://www.nps.gov/common/uploads/structured_data/3C85E84D-1DD8-B71B-0B188E7820D60F14.jpg",
-        "title": "Hidden Valley Hiker",
-        "altText": "hiker looks over Hidden Valley"
+        "url": "https://www.nps.gov/common/uploads/structured_data/951DB984-EC43-F25F-97EB4412FBBA71B4.jpg",
+        "title": "Bighorn Sheep",
+        "altText": "A bighorn sheep on top of a large rock"
       },
       {
-        "url": "https://www.nps.gov/common/uploads/structured_data/3C85EA46-1DD8-B71B-0B28B646B53F0C37.jpg",
-        "title": "Historic Keys Ranch",
-        "altText": "an historic wood house seen through the missing windshield of an old, rusty vehicle"
+        "url": "https://www.nps.gov/common/uploads/structured_data/9552DD53-EB6A-A8E2-E66347392001546A.jpg",
+        "title": "Learning Opportunities for Students and Kids",
+        "altText": "A ranger talking to a group of kids"
       }
     ],
     "designation": "National Park"
@@ -6500,14 +6500,14 @@
     "states": ["KY"],
     "images": [
       {
-        "url": "https://www.nps.gov/common/uploads/structured_data/145F1ECE-0B89-0D9E-48F101A0B0F88BEC.jpg",
-        "title": "Autumn at Sloans Pond",
-        "altText": "Trees with colorful autumn leaves surround a large pond and reflect off of its surface."
-      },
-      {
         "url": "https://www.nps.gov/common/uploads/structured_data/94A76787-FA1B-8DC8-71277FDFA5E7CC79.jpg",
         "title": "Cleaveland Avenue",
         "altText": "A long cave passage with an oval shape."
+      },
+      {
+        "url": "https://www.nps.gov/common/uploads/structured_data/94F61E66-ACE7-ED8C-FC411F6BFDD80490.jpg",
+        "title": "Good Spring Baptist Church",
+        "altText": "A small white church building with yellow flowers in the foreground."
       }
     ],
     "designation": "National Park"
@@ -6951,14 +6951,14 @@
     "states": ["AZ"],
     "images": [
       {
+        "url": "https://www.nps.gov/common/uploads/structured_data/6503C66A-DBDB-5475-0A4FC612460B443A.jpg",
+        "title": "Montezuma Castle",
+        "altText": "A large, five story adobe cliff dwelling built into a cave in the side of a cliff."
+      },
+      {
         "url": "https://www.nps.gov/common/uploads/structured_data/3C7D225B-1DD8-B71B-0B0DBFDBFAA82723.jpg",
         "title": "Montezuma Castle in the Cliff",
         "altText": "A 5-story masonry dwelling sits in a cliff alcove."
-      },
-      {
-        "url": "https://www.nps.gov/common/uploads/structured_data/3C7D24B8-1DD8-B71B-0BB914B45A478699.jpg",
-        "title": "Montezuma Well",
-        "altText": "Two cliff dwellings and a tree with yellow leaves above a pond."
       }
     ],
     "designation": "National Monument"
@@ -8597,14 +8597,14 @@
     "states": ["CO"],
     "images": [
       {
-        "url": "https://www.nps.gov/common/uploads/structured_data/88694C6C-F54C-6FCD-32E5B740E0F322C8.jpg",
-        "title": "Camping",
-        "altText": "A green tent is set up on a tent pad in a campsite"
+        "url": "https://www.nps.gov/common/uploads/structured_data/883337BE-AC11-BF00-9E8B290B38A30A7F.jpeg",
+        "title": "Hiking in fall",
+        "altText": "A man is standing on a bridge and looking up at a waterfall"
       },
       {
-        "url": "https://www.nps.gov/common/uploads/structured_data/8824D3C2-F84D-A622-C2DE87AC4B9A8BC9.jpg",
-        "title": "Cub Lake in fall",
-        "altText": "Cub Lake with reflections. Yellow and brown grasses line the edge of the lake."
+        "url": "https://www.nps.gov/common/uploads/structured_data/884D97C7-DE25-EC69-F4D8B6378AA8E14C.jpg",
+        "title": "Longs Peak and Mount Meeker",
+        "altText": "Snow dusts the surface of Longs Peak and Mount Meeker"
       }
     ],
     "designation": "National Park"
@@ -8933,7 +8933,7 @@
     "states": ["TX"],
     "images": [
       {
-        "url": "https://www.nps.gov/common/uploads/structured_data/733A078E-0D7B-DEA6-E52FB53569021F2D.jpg",
+        "url": "https://www.nps.gov/common/uploads/structured_data/3995BA25-C29C-3B97-79F553E715DDC852.jpg",
         "title": "Espada Aqueduct",
         "altText": "stone aqueduct with water filling the channel"
       },
@@ -9069,7 +9069,7 @@
     "id": "3D0F91B3-E847-4F75-9028-D26D269438F5",
     "url": "https://www.nps.gov/sara/index.htm",
     "name": "Saratoga",
-    "fullName": "Saratoga National Historical Park",
+    "fullName": "Saratoga National Battlefield Park",
     "parkCode": "sara",
     "description": "In 1777, a large British invasion force met an equally large American army here at Saratoga. After two intense battles, an eight-mile retreat, and a three-day siege, British General John Burgoyne surrendered his entire force. This first ever surrender of a British Army is one of the pivotal moments in determining the outcome of the Revolutionary War, forever changing the future of the world.",
     "latitude": 42.99522612,
@@ -9087,7 +9087,7 @@
         "altText": "A man wearing 18th-century clothing carrying a musket and a farmhouse are silhouetted by sunrise."
       }
     ],
-    "designation": "National Historical Park"
+    "designation": "National Battlefield Park"
   },
   {
     "id": "A83EFD38-9FCF-4996-A957-FE416A8C6B6D",
@@ -9173,14 +9173,14 @@
     "states": ["VA"],
     "images": [
       {
-        "url": "https://www.nps.gov/common/uploads/structured_data/187E49E6-C473-3B6C-32A5429B5516C17B.jpg",
-        "title": "Adventure Awaits",
-        "altText": "Visitors stand on a rocky outcrop overlooking the receding mountains."
+        "url": "https://www.nps.gov/common/uploads/structured_data/F726E107-F2A2-DE7F-810368BB1F1F3455.jpg",
+        "title": "A Clear Path to Winter Magic",
+        "altText": "A freshly plowed Skyline Drive."
       },
       {
-        "url": "https://www.nps.gov/common/uploads/structured_data/183B110E-E008-CDD3-EC95F668F6CC3657.jpg",
-        "title": "Animal Crossing",
-        "altText": "White-tailed bucks sparring in Big Meadows"
+        "url": "https://www.nps.gov/common/uploads/structured_data/F70EB558-FEEB-0922-298AAABDAD9987CD.jpg",
+        "title": "Adventure Awaits",
+        "altText": "Winter views along the Appalachian Trail to Hightop Summit."
       }
     ],
     "designation": "National Park"
@@ -9951,13 +9951,13 @@
     "images": [
       {
         "url": "https://www.nps.gov/common/uploads/structured_data/3C7E416E-1DD8-B71B-0B58F753A3057BFE.jpg",
-        "title": "Inside Tuzigoot",
-        "altText": "The inside of a masonry room with wood posts supporting the roof."
+        "title": "Inside Tuzigoot Citadel",
+        "altText": "The inside of a masonry pueblo room with large wood posts supporting the roof."
       },
       {
-        "url": "https://www.nps.gov/common/uploads/structured_data/1BF4A1B3-CB1F-BED5-CB8E3244024DC5CB.jpg",
-        "title": "Tavasci Marsh View",
-        "altText": "a green, vibrant wetland with a ridge with an adobe dwelling and mountains in the distance"
+        "url": "https://www.nps.gov/common/uploads/structured_data/64E70B07-CE44-B123-2EE7B3390978E7BB.jpg",
+        "title": "Pueblo Rooms from Citadel",
+        "altText": "The view overlooking an open, multi-room adobe dwelling. Mountains and a river valley are also seen."
       }
     ],
     "designation": "National Monument"
